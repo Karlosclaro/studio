@@ -50,7 +50,7 @@ export function BulSidebar() {
         <div className="relative">
           <Search className="absolute left-2 top-2.5 h-4 w-4 text-muted-foreground" />
           <Input 
-            placeholder="Quick search..." 
+            placeholder="Busca rápida..." 
             className="pl-8 bg-background/50 border-sidebar-border focus-visible:ring-primary" 
             value={search}
             onChange={(e) => setSearch(e.target.value)}
@@ -64,21 +64,21 @@ export function BulSidebar() {
               <SidebarMenuButton asChild isActive={pathname === '/'} className="font-medium">
                 <Link href="/">
                   <FileText className="w-4 h-4" />
-                  All Notes
+                  Todas as Notas
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
               <SidebarMenuButton onClick={handleCreateNote} className="text-primary hover:bg-primary/10">
                 <Plus className="w-4 h-4" />
-                New Note
+                Nova Nota
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel>Recent</SidebarGroupLabel>
+          <SidebarGroupLabel>Recentes</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {filteredNotes.slice(0, 10).map((note) => (
@@ -86,20 +86,20 @@ export function BulSidebar() {
                   <SidebarMenuButton asChild isActive={pathname === `/note/${note.id}`}>
                     <Link href={`/note/${note.id}`}>
                       <FileText className="w-4 h-4 text-muted-foreground" />
-                      <span className="truncate">{note.title || 'Untitled'}</span>
+                      <span className="truncate">{note.title || 'Sem título'}</span>
                     </Link>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
               ))}
               {filteredNotes.length === 0 && (
-                <div className="px-3 py-2 text-xs text-muted-foreground italic text-center">No notes found</div>
+                <div className="px-3 py-2 text-xs text-muted-foreground italic text-center">Nenhuma nota encontrada</div>
               )}
             </SidebarMenu>
           </SidebarGroupContent>
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel>Spaces</SidebarGroupLabel>
+          <SidebarGroupLabel>Espaços</SidebarGroupLabel>
           <SidebarMenu>
             {folders.map((folder) => (
               <SidebarMenuItem key={folder.id}>
@@ -118,8 +118,8 @@ export function BulSidebar() {
             B
           </div>
           <div className="flex flex-col overflow-hidden">
-            <span className="text-sm font-semibold truncate group-hover:text-primary transition-colors">Bul User</span>
-            <span className="text-xs text-muted-foreground truncate">Free Plan</span>
+            <span className="text-sm font-semibold truncate group-hover:text-primary transition-colors">Usuário Bul</span>
+            <span className="text-xs text-muted-foreground truncate">Plano Gratuito</span>
           </div>
         </div>
       </SidebarFooter>

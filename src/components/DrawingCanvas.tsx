@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useRef, useEffect, useState } from 'react';
@@ -86,17 +87,17 @@ export function DrawingCanvas({ initialData, onChange, className }: DrawingCanva
           size="sm" 
           onClick={() => setTool('pencil')}
         >
-          <Pencil className="w-4 h-4 mr-1" /> Pencil
+          <Pencil className="w-4 h-4 mr-1" /> Lápis
         </Button>
         <Button 
           variant={tool === 'eraser' ? 'default' : 'outline'} 
           size="sm" 
           onClick={() => setTool('eraser')}
         >
-          <Eraser className="w-4 h-4 mr-1" /> Eraser
+          <Eraser className="w-4 h-4 mr-1" /> Borracha
         </Button>
         <Button variant="ghost" size="sm" onClick={clear}>
-          <Trash2 className="w-4 h-4 mr-1" /> Clear
+          <Trash2 className="w-4 h-4 mr-1" /> Limpar
         </Button>
       </div>
       <canvas
