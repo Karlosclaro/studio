@@ -6,7 +6,7 @@ import { useParams } from 'next/navigation';
 import { Note } from '@/types/note';
 import { getNotes } from '@/lib/store';
 import { NoteEditor } from '@/components/NoteEditor';
-import { BulSidebar } from '@/components/MindSlateSidebar';
+import { BulSidebar } from '@/components/BulSidebar';
 import { SidebarInset } from '@/components/ui/sidebar';
 import { Loader2 } from 'lucide-react';
 

@@ -4,7 +4,7 @@
 import React, { useEffect, useState } from 'react';
 import { Note } from '@/types/note';
 import { getNotes } from '@/lib/store';
-import { BulSidebar } from '@/components/MindSlateSidebar';
+import { BulSidebar } from '@/components/BulSidebar';
 import { SidebarInset } from '@/components/ui/sidebar';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
