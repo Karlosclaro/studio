@@ -14,7 +14,7 @@ import {
   SidebarGroupLabel,
   SidebarGroupContent
 } from "@/components/ui/sidebar";
-import { Plus, FileText, Folder, Search, User } from 'lucide-react';
+import { Plus, FileText, Folder, Search } from 'lucide-react';
 import { Note, Folder as FolderType } from '@/types/note';
 import { getNotes, getFolders } from '@/lib/store';
 import Link from 'next/link';
@@ -44,14 +44,14 @@ export function BulSidebar() {
     <Sidebar className="border-r bg-sidebar">
       <SidebarHeader className="p-4 flex flex-col gap-4">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold shadow-sm">B</div>
+          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold shadow-sm transition-transform hover:scale-110 duration-200">B</div>
           <span className="text-xl font-bold tracking-tight">Bul</span>
         </div>
         <div className="relative">
           <Search className="absolute left-2 top-2.5 h-4 w-4 text-muted-foreground" />
           <Input 
             placeholder="Quick search..." 
-            className="pl-8 bg-background/50" 
+            className="pl-8 bg-background/50 border-sidebar-border focus-visible:ring-primary" 
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
@@ -92,7 +92,7 @@ export function BulSidebar() {
                 </SidebarMenuItem>
               ))}
               {filteredNotes.length === 0 && (
-                <div className="px-3 py-2 text-xs text-muted-foreground">No notes found</div>
+                <div className="px-3 py-2 text-xs text-muted-foreground italic text-center">No notes found</div>
               )}
             </SidebarMenu>
           </SidebarGroupContent>
@@ -112,13 +112,13 @@ export function BulSidebar() {
           </SidebarMenu>
         </SidebarGroup>
       </SidebarContent>
-      <SidebarFooter className="p-4 border-t">
-        <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">
+      <SidebarFooter className="p-4 border-t border-sidebar-border">
+        <div className="flex items-center gap-3 group cursor-pointer">
+          <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold animate-pulse group-hover:animate-none group-hover:scale-110 transition-transform duration-300">
             B
           </div>
           <div className="flex flex-col overflow-hidden">
-            <span className="text-sm font-semibold truncate">Bul User</span>
+            <span className="text-sm font-semibold truncate group-hover:text-primary transition-colors">Bul User</span>
             <span className="text-xs text-muted-foreground truncate">Free Plan</span>
           </div>
         </div>
