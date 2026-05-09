@@ -1,4 +1,3 @@
-
 "use client"
 
 import React, { useState, useEffect } from 'react';
@@ -136,7 +135,7 @@ export function NoteEditor({ initialNote }: NoteEditorProps) {
         </div>
         <div className="flex items-center gap-2">
           <Button variant="outline" size="sm" onClick={handleSummarize} disabled={summarizing}>
-            {summarizing ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : <Sparkles className="w-4 h-4 mr-2 text-accent-foreground" />}
+            {summarizing ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : <Sparkles className="w-4 h-4 mr-2 text-accent" />}
             Resumir
           </Button>
           <Button variant="default" size="sm" onClick={handleSave} className="bg-primary hover:bg-primary/90">
