@@ -42,8 +42,8 @@ export function MindSlateSidebar() {
     <Sidebar className="border-r bg-sidebar">
       <SidebarHeader className="p-4 flex flex-col gap-4">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold">M</div>
-          <span className="text-xl font-bold tracking-tight">MindSlate</span>
+          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold">B</div>
+          <span className="text-xl font-bold tracking-tight">Bul</span>
         </div>
         <div className="relative">
           <Search className="absolute left-2 top-2.5 h-4 w-4 text-muted-foreground" />

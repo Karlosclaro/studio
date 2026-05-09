@@ -32,7 +32,7 @@ export default function Home() {
           <header className="flex justify-between items-end mb-10">
             <div>
               <h1 className="text-4xl font-extrabold tracking-tight text-foreground mb-2">My Notes</h1>
-              <p className="text-muted-foreground">Welcome back to MindSlate. Your ideas, captured.</p>
+              <p className="text-muted-foreground">Welcome back to Bul. Your ideas, captured.</p>
             </div>
             <Button onClick={handleCreateNote} className="rounded-full h-12 px-6 bg-primary shadow-lg hover:shadow-xl transition-all">
               <Plus className="w-5 h-5 mr-2" /> Create New

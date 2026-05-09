@@ -4,7 +4,7 @@ import { SidebarProvider } from "@/components/ui/sidebar";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'MindSlate - Your Creative Workspace',
+  title: 'Bul - Your Creative Workspace',
   description: 'A modern note-taking app for thinking, drawing, and organizing.',
 };
 
