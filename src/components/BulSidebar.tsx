@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -19,6 +20,7 @@ import { getNotes, getFolders } from '@/lib/store';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { Input } from './ui/input';
+import { Logo } from './Logo';
 
 export function BulSidebar() {
   const [notes, setNotes] = useState<Note[]>([]);
@@ -43,7 +45,7 @@ export function BulSidebar() {
     <Sidebar className="border-r bg-sidebar">
       <SidebarHeader className="p-4 flex flex-col gap-4">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold shadow-sm transition-transform hover:scale-110 duration-200">B</div>
+          <Logo size={32} className="transition-transform hover:scale-110 duration-200" />
           <span className="text-xl font-bold tracking-tight">Bul</span>
         </div>
         <div className="relative">
@@ -113,8 +115,8 @@ export function BulSidebar() {
       </SidebarContent>
       <SidebarFooter className="p-4 border-t border-sidebar-border">
         <div className="flex items-center gap-3 group cursor-pointer">
-          <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold animate-pulse group-hover:animate-none group-hover:scale-110 transition-transform duration-300">
-            B
+          <div className="animate-pulse group-hover:animate-none transition-transform duration-300 group-hover:scale-110">
+            <Logo size={32} />
           </div>
           <div className="flex flex-col overflow-hidden">
             <span className="text-sm font-semibold truncate group-hover:text-primary transition-colors">Usuário Bul</span>

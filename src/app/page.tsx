@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -10,6 +11,7 @@ import { Button } from '@/components/ui/button';
 import { FileText, Plus, Clock, Tag } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { Logo } from '@/components/Logo';
 
 export default function Home() {
   const [notes, setNotes] = useState<Note[]>([]);
@@ -30,9 +32,12 @@ export default function Home() {
       <SidebarInset className="bg-background">
         <div className="p-8 max-w-6xl mx-auto w-full">
           <header className="flex justify-between items-end mb-10">
-            <div>
-              <h1 className="text-4xl font-extrabold tracking-tight text-foreground mb-2">MinhasNotas</h1>
-              <p className="text-muted-foreground">Bem-vindo de volta ao seu espaço de ideias.</p>
+            <div className="flex items-start gap-4">
+              <Logo size={48} className="mt-1 shadow-lg rounded-xl" />
+              <div>
+                <h1 className="text-4xl font-extrabold tracking-tight text-foreground mb-1">MinhasNotas</h1>
+                <p className="text-muted-foreground">Bem-vindo de volta ao seu espaço de ideias.</p>
+              </div>
             </div>
             <Button onClick={handleCreateNote} className="rounded-full h-12 px-6 bg-primary shadow-lg hover:shadow-xl transition-all">
               <Plus className="w-5 h-5 mr-2" /> Criar Nova
