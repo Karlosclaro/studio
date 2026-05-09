@@ -1,7 +1,8 @@
+
 import { Note, Folder } from '@/types/note';
 
-const NOTES_KEY = 'mindslate_notes';
-const FOLDERS_KEY = 'mindslate_folders';
+const NOTES_KEY = 'bul_notes';
+const FOLDERS_KEY = 'bul_folders';
 
 export const getNotes = (): Note[] => {
   if (typeof window === 'undefined') return [];

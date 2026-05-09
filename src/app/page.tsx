@@ -1,9 +1,10 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
 import { Note } from '@/types/note';
 import { getNotes } from '@/lib/store';
-import { MindSlateSidebar } from '@/components/MindSlateSidebar';
+import { BulSidebar } from '@/components/MindSlateSidebar';
 import { SidebarInset } from '@/components/ui/sidebar';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -26,7 +27,7 @@ export default function Home() {
 
   return (
     <div className="flex w-full">
-      <MindSlateSidebar />
+      <BulSidebar />
       <SidebarInset className="bg-background">
         <div className="p-8 max-w-6xl mx-auto w-full">
           <header className="flex justify-between items-end mb-10">

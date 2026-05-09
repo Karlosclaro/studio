@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -5,7 +6,7 @@ import { useParams } from 'next/navigation';
 import { Note } from '@/types/note';
 import { getNotes } from '@/lib/store';
 import { NoteEditor } from '@/components/NoteEditor';
-import { MindSlateSidebar } from '@/components/MindSlateSidebar';
+import { BulSidebar } from '@/components/MindSlateSidebar';
 import { SidebarInset } from '@/components/ui/sidebar';
 import { Loader2 } from 'lucide-react';
 
@@ -46,7 +47,7 @@ export default function NotePage() {
 
   return (
     <div className="flex w-full">
-      <MindSlateSidebar />
+      <BulSidebar />
       <SidebarInset>
         {note && <NoteEditor initialNote={note} />}
       </SidebarInset>

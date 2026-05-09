@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -12,14 +13,14 @@ import {
   SidebarGroupLabel,
   SidebarGroupContent
 } from "@/components/ui/sidebar";
-import { Plus, FileText, Folder, Hash, Settings, Search } from 'lucide-react';
+import { Plus, FileText, Folder, Search } from 'lucide-react';
 import { Note, Folder as FolderType } from '@/types/note';
 import { getNotes, getFolders } from '@/lib/store';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { Input } from './ui/input';
 
-export function MindSlateSidebar() {
+export function BulSidebar() {
   const [notes, setNotes] = useState<Note[]>([]);
   const [folders, setFolders] = useState<FolderType[]>([]);
   const [search, setSearch] = useState('');
@@ -42,7 +43,7 @@ export function MindSlateSidebar() {
     <Sidebar className="border-r bg-sidebar">
       <SidebarHeader className="p-4 flex flex-col gap-4">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold">B</div>
+          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold shadow-sm">B</div>
           <span className="text-xl font-bold tracking-tight">Bul</span>
         </div>
         <div className="relative">
