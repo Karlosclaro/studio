@@ -1,4 +1,3 @@
-
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -32,11 +31,11 @@ export default function Home() {
         <div className="p-8 max-w-6xl mx-auto w-full">
           <header className="flex justify-between items-end mb-10">
             <div>
-              <h1 className="text-4xl font-extrabold tracking-tight text-foreground mb-2">My Notes</h1>
-              <p className="text-muted-foreground">Welcome back to Bul. Your ideas, captured.</p>
+              <h1 className="text-4xl font-extrabold tracking-tight text-foreground mb-2">MinhasNotas</h1>
+              <p className="text-muted-foreground">Bem-vindo de volta ao seu espaço de ideias.</p>
             </div>
             <Button onClick={handleCreateNote} className="rounded-full h-12 px-6 bg-primary shadow-lg hover:shadow-xl transition-all">
-              <Plus className="w-5 h-5 mr-2" /> Create New
+              <Plus className="w-5 h-5 mr-2" /> Criar Nova
             </Button>
           </header>
 
@@ -46,10 +45,10 @@ export default function Home() {
                 <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-secondary mb-6">
                   <FileText className="w-10 h-10 text-primary" />
                 </div>
-                <h2 className="text-2xl font-bold mb-2">No notes yet</h2>
-                <p className="text-muted-foreground mb-8">Start your journey by creating your first creative note.</p>
+                <h2 className="text-2xl font-bold mb-2">Nenhuma nota ainda</h2>
+                <p className="text-muted-foreground mb-8">Comece sua jornada criando sua primeira nota criativa.</p>
                 <Button variant="outline" onClick={handleCreateNote}>
-                  Let&apos;s get started
+                  Vamos começar
                 </Button>
               </div>
             ) : (
@@ -59,7 +58,7 @@ export default function Home() {
                     <CardHeader className="pb-3">
                       <div className="flex justify-between items-start">
                         <CardTitle className="text-xl group-hover:text-primary transition-colors truncate">
-                          {note.title || 'Untitled'}
+                          {note.title || 'Sem título'}
                         </CardTitle>
                         <FileText className="w-4 h-4 text-muted-foreground" />
                       </div>
@@ -67,7 +66,7 @@ export default function Home() {
                     <CardContent>
                       <div className="flex flex-col gap-3">
                         <p className="text-sm text-muted-foreground line-clamp-3">
-                          {note.blocks.find(b => b.type === 'text')?.content || 'No text content...'}
+                          {note.blocks.find(b => b.type === 'text')?.content || 'Sem conteúdo de texto...'}
                         </p>
                         <div className="flex items-center gap-4 mt-auto pt-4 border-t border-muted">
                           <div className="flex items-center text-xs text-muted-foreground">
