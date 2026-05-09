@@ -34,4 +34,4 @@ Este projeto utiliza uma stack moderna e poderosa:
 - **Interface Responsiva:** Barra lateral colapsável e design focado na produtividade.
 
 ---
-Desenvolvido com ❤️ no Firebase Studio.
+Desenvolvido com ❤️ no Firebase Studio, pelo Karlos Claro
